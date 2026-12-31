@@ -72,6 +72,24 @@ Stuck means the vehicle moved less than 0.2 m in the world plane for more than 1
 
 ---
 
+## Setup
+
+Python 3.10 is recommended.
+
+```bash
+git clone https://github.com/damnilo/DQN-Driving-Agent.git
+cd DQN-Driving-Agent
+python -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+`requirements.txt` installs PyTorch, NumPy and MetaDrive 0.4.3 (`metadrive-simulator`). For GPU training, install the CUDA build of PyTorch from [pytorch.org](https://pytorch.org/get-started/locally/) before running `pip install -r requirements.txt`.
+
+Checkpoints, logs and the expert dataset are not in the repository (`checkpoints/`, `logs/` and `dataset/` are gitignored), so run the training pipeline below to produce them before `python main.py`.
+
+---
+
 ## Training Pipeline
 
 Run the stages in order. Each stage loads the checkpoint produced by the previous one.

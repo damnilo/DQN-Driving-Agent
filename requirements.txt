@@ -1,0 +1,3 @@
+torch
+numpy
+metadrive-simulator==0.4.3
